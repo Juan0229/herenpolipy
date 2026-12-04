@@ -1,0 +1,26 @@
+Comparaciones
+Se implementaron los métodos especiales de comparación (__gt__, __lt__, __eq__, __ne__, __le__, __ge__) en la clase Coche, permitiendo comparar objetos por su modelo usando operadores como >, <, ==, !=, <= y >=.
+
+Ejercicio en clase - Vehiculos
+Se modelo una jerarquia de dos niveles con la clase base Vehiculo (marca), la clase Automovil que agrega modelo y la clase Deportivo que agrega velocidad_maxima. Se utilizo super() para llamar al constructor de la clase padre y se implemeno un metodo para mostrar todos los datos del vehiculo deportivo.
+
+Polimorfismo
+Se mostro como objetos de diferentes clases (Pajaro y Serpiente) responden al mismo metodo desplazar con implementaciones distintas. Se creo una función mover que recibe cualquier objeto y ejecuta su metodo desplazar, demostrando el polimorfismo por herencia e interfaz comun.
+
+Ejercicio 1 - Deportes
+Se diseno una jerarquia con la clase base Deportes y las clases derivadas Futbol, Baloncesto y Volley_Ball. Cada clase derivada sobreescribe el metodo jugar con su propia implementacion.
+
+Ejercicio 2 - Figuras geometricas
+Se declaro la clase base Figura con los metodos area y perimetro, y se crearon las clases derivadas Circulo, Cuadrado y Rectangulo. Cada clase derivada implementa sus propios calculos de area y perimetro segun sus caracteristicas geometricas.
+
+Ejercicio 3 - Jerarquia de animales
+Se implemeno una jerarquia de herencia con al menos cuatro niveles de derivacion (Animal, Mamifero, Carnivoro, Leon), demostrando como los metodos y atributos se heredan y se agregan progresivamente en cada nivel de la cadena.
+
+Ejercicio 4 - Cuadrilateros
+Se implemeno la clase base Cuadrilatero con atributos base y altura y el metodo calcula_area. Se crearon las clases derivadas Cuadrado, Rectangulo y Trapezoide. Se uso un objeto polimorfico para calcular el area de cada figura a traves del mismo metodo.
+
+Ejercicio 5 - Punto y Circulo
+Se creo la clase base Punto con coordenadas x e y y el metodo distancia para calcular la distancia entre dos puntos. Se definio la clase Circulo que hereda de Punto, agregando las coordenadas del centro y el atributo radio.
+
+Ejercicio 6 - Circulo, Cilindro y Cilindro hueco
+Se diseno una jerarquia donde Cilindro hereda de Circulo agregando altura, y CilindroHueco hereda de Cilindro agregando radio interno. Se calcularon la longitud de la circunferencia y las areas del circulo, del cilindro y del cilindro hueco utilizando las formulas geometricas correspondientes.
